@@ -40,6 +40,10 @@ try {
     }
 } catch { }
 
+# 用 GitHub 的“设备码”登录方式：黑框给出一个一次性代码，浏览器打开 github.com/login/device 输入即可。
+# 不走 127.0.0.1 本地回调，避免“127.0.0.1 拒绝连接”的浏览器错误页。
+if (-not $env:GCM_GITHUB_AUTHMODES) { $env:GCM_GITHUB_AUTHMODES = 'device' }
+
 if (-not (Test-Path -LiteralPath (Join-Path $root '.git'))) {
     Write-Host "当前目录不是 git 仓库（没有 .git）。请确认脚本放在项目根目录。" -ForegroundColor Yellow
     exit 1
@@ -119,7 +123,8 @@ if ($existing) {
 
 Write-Host ""
 Write-Host "准备推送到：$RepoUrl" -ForegroundColor Cyan
-Write-Host "（第一次推送会弹出 GitHub 浏览器登录 → 点 Sign in with your browser → 授权即可；不需要把密码发给我）"
+Write-Host "如果黑框显示一串 GitHub 登录设备码（像 XXXX-XXXX）：浏览器打开 https://github.com/login/device ，登录后输入它即可。"
+Write-Host "（不需要把密码或代码发给我；授权只发生在 GitHub 官方页面）"
 Write-Host ""
 
 $oldEap = $ErrorActionPreference
@@ -129,11 +134,11 @@ $pushExit = $LASTEXITCODE
 $ErrorActionPreference = $oldEap
 if ($pushExit -ne 0) {
     Write-Host ""
-    Write-Host "推送没有成功。请检查：" -ForegroundColor Yellow
-    Write-Host "  1. GitHub 上是否已经创建同名仓库？必须先在网页新建空仓库，不能带 README/许可文件。"
-    Write-Host "  2. 仓库地址里的用户名/仓库名是否写对？（复制地址栏里的地址）"
-    Write-Host "  3. 如果提示身份验证失败：重新运行脚本，在弹出窗口点 Sign in with your browser 登录 GitHub。"
-    Write-Host "  4. 如果仓库里已经有文件（创建时勾了 README）：最简单是删除该仓库，重新建一个空仓库，再运行本脚本。"
+    Write-Host "推送没有成功。请看上面 git 的报错（最常见是登录还没完成）：" -ForegroundColor Yellow
+    Write-Host "  1. 重新双击 publish-github.bat；黑框出现 XXXX-XXXX 设备码时，到 https://github.com/login/device 登录并输入。"
+    Write-Host "  2. 如果提示 could not read Username / Authentication failed：也是登录没完成，按上一条重新授权。"
+    Write-Host "  3. 如果提示 non-fast-forward / rejected：不要删除仓库，把黑框截图发我。"
+    Write-Host "  4. 如果提示 Could not resolve host / timeout：是网络或代理问题，把截图发我。"
     exit 1
 }
 
