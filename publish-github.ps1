@@ -28,6 +28,18 @@ if (-not $gitCmd) {
     exit 1
 }
 
+# 如果系统启用了代理，git 需要 HTTPS_PROXY 才能连上 github.com（浏览器能上但命令行不能上时常见）
+try {
+    $ie = Get-ItemProperty -Path 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings' -ErrorAction SilentlyContinue
+    if ($ie -and $ie.ProxyEnable -eq 1 -and $ie.ProxyServer -and -not $env:HTTPS_PROXY) {
+        $proxy = [string]$ie.ProxyServer
+        if ($proxy -notmatch '^(https?|socks5?)://') { $proxy = 'http://' + $proxy }
+        $env:HTTPS_PROXY = $proxy
+        $env:HTTP_PROXY = $proxy
+        Write-Host "检测到系统代理，git 本次将通过 $proxy 访问 GitHub。"
+    }
+} catch { }
+
 if (-not (Test-Path -LiteralPath (Join-Path $root '.git'))) {
     Write-Host "当前目录不是 git 仓库（没有 .git）。请确认脚本放在项目根目录。" -ForegroundColor Yellow
     exit 1
@@ -58,6 +70,19 @@ if ($branch -ne 'main') {
     exit 1
 }
 
+$existing = ''
+$oldEap = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+$existingRaw = & git config --get remote.origin.url 2>$null
+$existingExit = $LASTEXITCODE
+$ErrorActionPreference = $oldEap
+if ($existingExit -eq 0 -and $existingRaw) { $existing = (($existingRaw | Out-String).Trim()) }
+
+if (-not $RepoUrl -and $existing) {
+    $RepoUrl = $existing
+    Write-Host "检测到已保存的仓库地址：$RepoUrl" -ForegroundColor Cyan
+    Write-Host "直接使用这个地址。"
+}
 if (-not $RepoUrl) {
     Write-Host "请先在 GitHub 网页创建一个【空仓库】（New repository，不要勾 README / .gitignore / License）。"
     Write-Host "创建后复制它的 HTTPS 地址，例如： https://github.com/你的用户名/cuoti-variant-generator.git"
@@ -74,24 +99,35 @@ if (-not $RepoUrl.StartsWith('https://github.com/')) {
 if ($RepoUrl.EndsWith('/')) { $RepoUrl = $RepoUrl.TrimEnd('/') }
 if (-not $RepoUrl.EndsWith('.git')) { $RepoUrl = $RepoUrl + '.git' }
 
-$existing = & git remote get-url origin 2>$null
-if ($LASTEXITCODE -eq 0 -and $existing) {
-    $existing = ($existing | Out-String).Trim()
+if ($existing) {
     if ($existing -ne $RepoUrl) {
+        $oldEap = $ErrorActionPreference
+        $ErrorActionPreference = 'Continue'
         & git remote set-url origin $RepoUrl
+        $remoteExit = $LASTEXITCODE
+        $ErrorActionPreference = $oldEap
+        if ($remoteExit -ne 0) { Write-Host "修改 git remote 失败。"; exit 1 }
     }
 } else {
+    $oldEap = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
     & git remote add origin $RepoUrl
+    $remoteExit = $LASTEXITCODE
+    $ErrorActionPreference = $oldEap
+    if ($remoteExit -ne 0) { Write-Host "添加 git remote 失败。"; exit 1 }
 }
-if ($LASTEXITCODE -ne 0) { Write-Host "设置 git remote 失败。"; exit 1 }
 
 Write-Host ""
 Write-Host "准备推送到：$RepoUrl" -ForegroundColor Cyan
 Write-Host "（第一次推送会弹出 GitHub 浏览器登录 → 点 Sign in with your browser → 授权即可；不需要把密码发给我）"
 Write-Host ""
 
+$oldEap = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
 & git push -u origin main
-if ($LASTEXITCODE -ne 0) {
+$pushExit = $LASTEXITCODE
+$ErrorActionPreference = $oldEap
+if ($pushExit -ne 0) {
     Write-Host ""
     Write-Host "推送没有成功。请检查：" -ForegroundColor Yellow
     Write-Host "  1. GitHub 上是否已经创建同名仓库？必须先在网页新建空仓库，不能带 README/许可文件。"

@@ -25,13 +25,13 @@
    点绿色的 **Code** 按钮，在 HTTPS 标签下复制地址，形如：
    `https://github.com/你的用户名/cuoti-variant-generator.git`
 
-> 如果你不小心勾了 README 等项目，仓库就不是空的了，推送会报错。最简单的处理：进 Settings → 拉到最底 Danger Zone → Delete this repository 删除它，按上面重建成空仓库。
+> 如果仓库里已经自动生成了 README，先不要急：把仓库地址发给维护你的 AI，可以把远端 README 合并进本地历史后再推；当然最简单的办法还是进 Settings → 拉到最底 Danger Zone → Delete this repository 删除它，按上面重建成空仓库。
 
 ## 第 2 步：双击一键脚本上传
 
 1. 在文件资源管理器打开 `E:\Ai项目\错题变式题生成器`。
 2. 双击 **`publish-github.bat`**（如果不放心，可右键 → 以管理员身份运行，不过一般不用）。
-3. 黑框里提示“把仓库地址粘贴到这里”时，按 `Ctrl+V` 粘贴第 1 步复制的 HTTPS 地址，按回车。
+3. 如果本机已经保存过仓库地址（比如之前运行过一次），脚本会直接显示“检测到已保存的仓库地址”并继续；否则黑框会提示粘贴地址，按 `Ctrl+V` 粘贴第 1 步复制的 HTTPS 地址，按回车。
 4. 第一次会弹出 GitHub 登录窗口（Git Credential Manager）：
    - 点 **Sign in with your browser** → 浏览器打开 GitHub → 点授权 / Authorize；
    - 授权成功后回到黑框，自动开始上传。
