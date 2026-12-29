@@ -1,0 +1,95 @@
+/* 错题变式 · 手机版 v0.3（安卓 WebView 全屏布局）
+   在 design/v1 的视觉基础上补：真实照片区、OCR 遮罩、失败/重试页、空记录状态、选项列表等 */
+
+[hidden] { display: none !important; }
+
+html, body { height: 100%; }
+body.app { overflow: hidden; background: var(--cream); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body.app .studio { display: block; min-height: 0; width: 100vw; height: 100vh; height: 100dvh; overflow: hidden; background: var(--cream); }
+body.app .studio::before, body.app .studio::after { display: none !important; }
+body.app .studio-aside { display: none !important; }
+body.app .stage { display: block; min-height: 0; padding: 0; }
+body.app .stage-note { display: none !important; }
+body.app .phone { width: 100vw; height: 100vh; height: 100dvh; padding: 0; border-radius: 0; background: var(--cream); box-shadow: none; zoom: 1 !important; transform: none !important; }
+body.app .phone::before, body.app .phone::after { display: none !important; }
+body.app .phone-screen { width: 100vw; height: 100vh; height: 100dvh; border-radius: 0; background: var(--cream); }
+body.app .statusbar { display: none !important; }
+body.app .screen { padding-top: 0; }
+body.app .welcome-inner { padding-top: 18px; }
+body.app .home-pad { padding-top: 16px; }
+body.app .confirm-pad, body.app .result-pad, body.app .connect-pad { padding-top: 10px; }
+body.app .loading-inner { padding-top: 16px; }
+body.app .history-pad, body.app .me-pad { padding-top: 15px; }
+body.app .error-pad { padding-top: 10px; }
+body.app { touch-action: manipulation; }
+body.app button { touch-action: manipulation; }
+
+/* 让“变式结果 / 核对题目 / 连接 DeepSeek / 出题没成功”的标题相对屏幕真正居中 */
+body.app .topbar { position: relative; }
+body.app .topbar-title { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; pointer-events: none; }
+
+/* 真实照片区（取代设计稿里的纸卡样张） */
+body.app .photo-card { padding: 10px; min-height: 0; align-items: center; justify-content: center; }
+body.app .photo-preview { display: block; width: 100%; max-height: 300px; object-fit: contain; border-radius: 16px; background: #fffaf3; }
+body.app .ocr-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; gap: 9px; border-radius: 24px; background: rgba(48, 35, 74, .46); color: #fffdf9; font-size: 13px; font-weight: 600; letter-spacing: .03em; -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+body.app .ocr-spinner { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .34); border-top-color: #fff; animation: spin 1s linear infinite; }
+body.app .recog-card textarea:disabled { opacity: .6; -webkit-text-fill-color: var(--ink-3); }
+
+/* v0.3：原题也要有答案与解析（默认藏起，点开才生成 DOM） */
+.origin-answer-panel { margin-top: 8px; }
+.origin-answer-panel .answer-toggle { padding: 9px 11px; font-size: 11.5px; }
+.origin-answer-panel .answer-inner { padding-top: 10px; }
+.origin-selfcheck { margin-top: 9px; padding: 8px 10px; border-radius: 12px; background: #eaf3ee; color: #3f6a5a; font-size: 11px; line-height: 1.65; display: flex; flex-direction: column; gap: 3px; }
+.origin-selfcheck b { font-size: 10.5px; letter-spacing: .08em; }
+.origin-answer-missing { margin-top: 8px; padding: 8px 10px; border-radius: 14px; background: #f5f0fa; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.origin-answer-missing > span { color: var(--ink-3); font-size: 11px; line-height: 1.5; }
+.origin-fetch-btn { flex: none; padding: 6px 10px; border-radius: 999px; background: var(--lilac-deep); color: #fffdf9; font-size: 11px; font-weight: 600; }
+.origin-fetch-btn:disabled { opacity: .62; }
+
+.inline-link { color: var(--lilac-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.btn.is-loading .icon { animation: spin 1s linear infinite; }
+.btn:disabled { opacity: .68; cursor: default; }
+
+/* 选择题选项（如模型返回单选题/多选题） */
+.q-options { display: flex; flex-direction: column; gap: 6px; margin: 9px 0 3px; list-style: none; }
+.q-options li { display: flex; align-items: flex-start; gap: 7px; padding: 8px 10px; border-radius: 11px; background: #f8f4ee; color: var(--ink-2); font-size: 13.2px; line-height: 1.65; }
+.q-options li b { flex: none; width: 16px; color: var(--lilac-deep); font-family: Georgia, "Times New Roman", serif; font-size: 12.5px; }
+
+/* 首页 / 错题本 空记录状态 */
+.empty-card { display: flex; align-items: center; gap: 11px; padding: 15px 14px; border-radius: 22px; background: rgba(255, 253, 249, .55); border: 1px dashed rgba(114, 93, 152, .28); color: var(--ink-2); }
+.empty-card .ec-ico { width: 42px; height: 42px; flex: none; border-radius: 14px; display: grid; place-items: center; background: var(--lilac-soft); color: var(--lilac-deep); font-size: 20px; }
+.empty-card strong { display: block; margin-bottom: 2px; font-size: 13px; font-weight: 600; color: var(--ink); }
+.empty-card p { font-size: 11.6px; line-height: 1.65; color: var(--ink-3); }
+.empty-result .er-actions { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+.empty-result .mini-btn { padding: 7px 12px; border-radius: 999px; background: var(--lilac-soft); color: var(--lilac-deep); font-size: 11.5px; font-weight: 600; }
+.empty-result .empty-hint { font-size: 11.8px; line-height: 1.7; }
+
+/* 失败态 */
+.failed-ink { color: #8a4c3f !important; background: #fbeae2 !important; }
+.error-screen { background: radial-gradient(420px 320px at 100% 0%, rgba(249, 220, 207, .58), transparent 70%), radial-gradient(380px 300px at -10% 42%, rgba(228, 214, 247, .55), transparent 70%), var(--cream); }
+.error-pad { display: flex; flex-direction: column; min-height: 100%; padding-bottom: 22px; }
+.error-art { position: relative; height: 128px; display: flex; align-items: center; justify-content: center; margin: 2px 0 2px; }
+.ea-bg { position: absolute; width: 200px; height: 200px; border-radius: 50%; background: radial-gradient(closest-side, rgba(244, 215, 200, .82), transparent); }
+.ea-mark { position: relative; width: 78px; height: 78px; border-radius: 26px; display: grid; place-items: center; color: #fffdf9; background: linear-gradient(145deg, #d2a18a, #b27864); font-size: 33px; transform: rotate(-6deg); box-shadow: 0 22px 34px -16px rgba(143, 92, 71, .45), inset 0 1px 0 rgba(255, 255, 255, .3); }
+.error-title { font-family: var(--font-serif); font-size: 28px; line-height: 1.46; font-weight: 700; letter-spacing: .01em; color: var(--ink); margin-bottom: 9px; }
+.error-title .marker::after { bottom: 4px; height: 10px; }
+.error-lead { font-size: 13px; line-height: 1.8; color: var(--ink-2); margin-bottom: 11px; }
+.error-message { padding: 11px 13px; margin-bottom: 9px; border-radius: 17px; background: #fbf0e7; border: 1px solid rgba(177, 121, 92, .22); color: #7d513d; font-size: 12.6px; line-height: 1.72; }
+.error-origin { padding: 10px 13px; margin-bottom: 11px; border-radius: 17px; background: rgba(255, 253, 249, .72); border: 1px solid rgba(98, 80, 132, .08); color: var(--ink-2); font-size: 12.6px; line-height: 1.7; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.error-origin b { display: block; margin-bottom: 2px; font-size: 10.5px; font-weight: 600; letter-spacing: .08em; color: var(--ink-3); }
+.error-actions { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.error-links { display: flex; justify-content: center; align-items: center; gap: 12px; }
+.error-links .err-dot { color: #b7a8c8; font-size: 12px; }
+.error-links .link-btn { font-size: 12.2px; padding: 8px 4px; }
+.error-actions .btn-primary { margin-bottom: 1px; }
+
+/* 更窄的安卓机型（360dp）兜底 */
+@media (max-width: 374px) {
+  body.app .page-pad { padding-left: 17px; padding-right: 17px; }
+  body.app .hero-title { font-size: 24px; }
+  body.app .hero-hint { display: none; }
+  body.app .recent-tag { font-size: 11.5px; }
+  body.app .diff-tab { padding-left: 8px; padding-right: 6px; }
+  body.app .dt-name { font-size: 12px; }
+  body.app .qcard-text { font-size: 15.3px; }
+}

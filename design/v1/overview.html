@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>错题变式 · 界面提案 v1 · 总览</title>
+<style>
+  :root{
+    --ink:#2e2740; --ink2:#625973; --ink3:#978da8; --cream:#f5f0e8; --paper:#fffdf9;
+    --lilac:#7a62b1; --lilac-deep:#5e4a92; --peach:#efb091; --sage:#7fab9b;
+    --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+    --sans:"Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    width:2280px; background:#f2ede5; color:var(--ink); font-family:var(--sans);
+    background-image:
+      radial-gradient(1000px 760px at -3% -3%, #faeee3 0%, rgba(250,238,227,0) 62%),
+      radial-gradient(1200px 900px at 102% 102%, #e5dcf4 0%, rgba(229,220,244,0) 64%);
+  }
+  .board{width:2280px;padding:74px 100px 74px;position:relative;overflow:hidden;}
+  .board::after{content:"";position:absolute;right:-240px;top:-240px;width:760px;height:760px;border-radius:50%;border:2px solid rgba(117,93,158,.08);box-shadow:0 0 0 90px rgba(117,93,158,.025),0 0 0 180px rgba(117,93,158,.014);pointer-events:none;}
+  .topline{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;}
+  .brand{display:flex;align-items:center;gap:18px;}
+  .mark{width:56px;height:56px;border-radius:19px;background:linear-gradient(140deg,#8d75c6,#5d4a91);display:grid;place-items:center;color:#fff;font-size:29px;box-shadow:0 14px 28px -12px rgba(93,75,145,.65);}
+  .brand-name{font-family:var(--serif);font-weight:700;font-size:33px;letter-spacing:.06em;}
+  .ver{font-size:20px;color:var(--ink3);letter-spacing:.08em;border:1px solid rgba(90,75,125,.18);border-radius:999px;padding:8px 20px;margin-left:8px;}
+  .audience{font-size:22px;color:var(--ink2);letter-spacing:.09em;}
+  .audience b{color:var(--lilac-deep);font-weight:600;}
+  .hero{display:flex;justify-content:space-between;align-items:flex-end;margin-top:55px;position:relative;z-index:1;}
+  h1{font-family:var(--serif);font-size:104px;line-height:1.25;letter-spacing:.005em;margin:0;font-weight:700;}
+  .marker{color:var(--lilac-deep);position:relative;display:inline-block;z-index:0;}
+  .marker::after{content:"";position:absolute;z-index:-1;left:-8px;right:-8px;bottom:14px;height:22px;border-radius:50%;background:linear-gradient(90deg,rgba(242,176,146,.86),rgba(247,211,180,.48));transform:rotate(-1.5deg);}
+  .hero p{font-size:24px;line-height:1.85;color:var(--ink2);margin:24px 0 0;letter-spacing:.02em;}
+  .hero-right{display:flex;flex-direction:column;align-items:flex-end;gap:28px;padding-bottom:10px;}
+  .flow{display:flex;align-items:center;gap:10px;font-size:20px;color:var(--ink2);}
+  .flow span.dot{width:6px;height:6px;border-radius:50%;background:#c4b5d6;}
+  .flow b{font-weight:600;color:var(--lilac-deep);}
+  .palette{display:flex;gap:22px;}
+  .sw{display:flex;align-items:center;gap:9px;font-size:17px;color:var(--ink2);}
+  .sw i{display:block;width:30px;height:30px;border-radius:50%;border:1px solid rgba(60,45,80,.12);box-shadow:inset 0 0 0 3px rgba(255,255,255,.4);}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:38px 32px;margin-top:52px;position:relative;z-index:1;}
+  .tile{display:flex;flex-direction:column;}
+  .tile-head{display:flex;gap:14px;align-items:flex-start;min-height:106px;}
+  .idx{font-family:Georgia,"Times New Roman",serif;font-size:29px;letter-spacing:.03em;color:#b18d67;line-height:1.45;flex:none;width:47px;}
+  .tname{font-family:var(--serif);font-weight:700;font-size:27px;letter-spacing:.04em;line-height:1.35;}
+  .tdesc{font-size:15.5px;line-height:1.7;color:var(--ink3);margin-top:5px;letter-spacing:.01em;}
+  .shot{border-radius:35px;overflow:hidden;box-shadow:0 34px 56px -32px rgba(56,36,94,.5),0 0 0 1px rgba(65,45,100,.12);background:#f7f1e8;}
+  .shot img{display:block;width:100%;height:auto;}
+  .footer{display:flex;justify-content:space-between;align-items:center;margin-top:46px;padding-top:25px;border-top:1px solid rgba(104,85,135,.16);font-size:18.5px;color:var(--ink3);letter-spacing:.04em;position:relative;z-index:1;}
+  .footer b{font-weight:600;color:var(--ink2);}
+  .footer .right{display:flex;gap:26px;align-items:center;}
+  .pill{border-radius:999px;background:rgba(255,253,249,.64);border:1px solid rgba(92,75,125,.12);padding:7px 16px;font-size:17px;color:var(--ink2);}
+</style>
+</head>
+<body>
+<div class="board">
+  <div class="topline">
+    <div class="brand">
+      <span class="mark">✦</span>
+      <span class="brand-name">错题变式</span>
+      <span class="ver">界面提案 · v1</span>
+    </div>
+    <div class="audience">给高三女生用的 <b>数学错题变式工具</b></div>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>把错题，<br>变成你的<span class="marker">拿手题</span>。</h1>
+      <p>拍下错题 → 核对文字 → 3 道变式 → 自动存档 → 随时回看。<br>奶油纸感、晨雾丁香，再加一点杏桃色的温度：柔和，但不轻飘。</p>
+    </div>
+    <div class="hero-right">
+      <div class="flow"><b>拍照</b><span class="dot"></span><b>核对</b><span class="dot"></span><b>3 道变式</b><span class="dot"></span><b>存进错题本</b><span class="dot"></span><b>随时回看</b></div>
+      <div class="palette">
+        <span class="sw"><i style="background:#6a559f"></i>梅子紫</span>
+        <span class="sw"><i style="background:#f5f0e8"></i>奶油纸</span>
+        <span class="sw"><i style="background:#f2b69c"></i>杏桃</span>
+        <span class="sw"><i style="background:#86ab9d"></i>鼠尾草</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="tile">
+      <div class="tile-head"><span class="idx">01</span><div><div class="tname">欢迎 · 首次打开</div><div class="tdesc">一进来就知道能做什么。记录、真题参照与分步解析，三句话说清。</div></div></div>
+      <div class="shot"><img src="screens/01-welcome.png" alt="欢迎页"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">02</span><div><div class="tname">今天 · 首页</div><div class="tdesc">「上传错题」一眼可见；最近记录躺在下方，刚记的题不会找不到。</div></div></div>
+      <div class="shot"><img src="screens/02-home.png" alt="首页"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">03</span><div><div class="tname">上传方式 · 底部弹层</div><div class="tdesc">拍照、相册、粘贴文字都在手边。提示：确认后自动存进错题本。</div></div></div>
+      <div class="shot"><img src="screens/03-upload-sheet.png" alt="上传方式"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">04</span><div><div class="tname">核对题目 · 可改错字</div><div class="tdesc">原图与识别文字同屏；直接改。确认即存记录，识别考点也先说一声。</div></div></div>
+      <div class="shot"><img src="screens/04-confirm.png" alt="核对题目"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">05</span><div><div class="tname">生成中 · 三阶段动效</div><div class="tdesc">「原错题已存入错题本」先亮起来；进度环、步骤条慢慢走，等待不焦虑。</div></div></div>
+      <div class="shot"><img src="screens/05-loading.png" alt="生成中"></div>
+    </div>
+
+    <div class="tile">
+      <div class="tile-head"><span class="idx">06</span><div><div class="tname">变式结果 · 答案展开</div><div class="tdesc">三档难度横着切；答案先藏后展。考点、难度、分步解析、命题参考齐全。</div></div></div>
+      <div class="shot"><img src="screens/06-result-basic-open.png" alt="变式结果"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">07</span><div><div class="tname">综合提高 · 向上生长</div><div class="tdesc">同一道错题往上长：边角互化 + 基本不等式，易错提醒跟在解析后面。</div></div></div>
+      <div class="shot"><img src="screens/08-result-challenge.png" alt="综合提高"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">08</span><div><div class="tname">错题本 · 随时回看</div><div class="tdesc">每次上传都有记录。搜索、按考点筛选、按日期分组；点开就是原题与它的变式。</div></div></div>
+      <div class="shot"><img src="screens/09-history.png" alt="错题本"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">09</span><div><div class="tname">我的 · 连接与数据</div><div class="tdesc">连接状态、被遮住的 Key、本地数据一眼看清；提醒「仅供参考，请核对」。</div></div></div>
+      <div class="shot"><img src="screens/10-me.png" alt="我的"></div>
+    </div>
+    <div class="tile">
+      <div class="tile-head"><span class="idx">10</span><div><div class="tname">连接引导 · API Key</div><div class="tdesc">填一次自己的 Key，手机直连 DeepSeek。怎么申请、花谁的钱，都讲明白。</div></div></div>
+      <div class="shot"><img src="screens/11-connect.png" alt="连接 DeepSeek"></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div><b>可交互原型</b>　·　共 13 张界面状态 · 点按即可走完整流程（仅演示，不调用 API）</div>
+    <div class="right">
+      <span class="pill">页面滑入</span><span class="pill">弹层上滑</span><span class="pill">难度切换</span><span class="pill">答案折叠</span><span class="pill">进度环 / 步骤条</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

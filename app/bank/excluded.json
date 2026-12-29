@@ -1,0 +1,1503 @@
+{
+ "count": 213,
+ "reasons": {
+  "choice-options-not-4": 8,
+  "no-source-solution": 112,
+  "bad-source-paper": 69,
+  "duplicate-stem": 23,
+  "single-answer-length": 1
+ },
+ "items": [
+  {
+   "id": "gk-2016-n1w-09",
+   "paperId": "2016-n1w",
+   "number": 9,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  },
+  {
+   "id": "gk-2017-n1w-06",
+   "paperId": "2017-n1w",
+   "number": 6,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  },
+  {
+   "id": "gk-2017-n1w-08",
+   "paperId": "2017-n1w",
+   "number": 8,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  },
+  {
+   "id": "gk-2019-n1w-01",
+   "paperId": "2019-n1w",
+   "number": 1,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-02",
+   "paperId": "2019-n1w",
+   "number": 2,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-03",
+   "paperId": "2019-n1w",
+   "number": 3,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-04",
+   "paperId": "2019-n1w",
+   "number": 4,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-05",
+   "paperId": "2019-n1w",
+   "number": 5,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-06",
+   "paperId": "2019-n1w",
+   "number": 6,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-07",
+   "paperId": "2019-n1w",
+   "number": 7,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-08",
+   "paperId": "2019-n1w",
+   "number": 8,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-09",
+   "paperId": "2019-n1w",
+   "number": 9,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-10",
+   "paperId": "2019-n1w",
+   "number": 10,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-11",
+   "paperId": "2019-n1w",
+   "number": 11,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-12",
+   "paperId": "2019-n1w",
+   "number": 12,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-13",
+   "paperId": "2019-n1w",
+   "number": 13,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-14",
+   "paperId": "2019-n1w",
+   "number": 14,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-15",
+   "paperId": "2019-n1w",
+   "number": 15,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2019-n1w-16",
+   "paperId": "2019-n1w",
+   "number": 16,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-01",
+   "paperId": "2020-n1w",
+   "number": 1,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-02",
+   "paperId": "2020-n1w",
+   "number": 2,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-03",
+   "paperId": "2020-n1w",
+   "number": 3,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-04",
+   "paperId": "2020-n1w",
+   "number": 4,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-05",
+   "paperId": "2020-n1w",
+   "number": 5,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-06",
+   "paperId": "2020-n1w",
+   "number": 6,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-07",
+   "paperId": "2020-n1w",
+   "number": 7,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-08",
+   "paperId": "2020-n1w",
+   "number": 8,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-09",
+   "paperId": "2020-n1w",
+   "number": 9,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-10",
+   "paperId": "2020-n1w",
+   "number": 10,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-11",
+   "paperId": "2020-n1w",
+   "number": 11,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-12",
+   "paperId": "2020-n1w",
+   "number": 12,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-13",
+   "paperId": "2020-n1w",
+   "number": 13,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-14",
+   "paperId": "2020-n1w",
+   "number": 14,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-15",
+   "paperId": "2020-n1w",
+   "number": 15,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2020-n1w-16",
+   "paperId": "2020-n1w",
+   "number": 16,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-01",
+   "paperId": "2021-nbw",
+   "number": 1,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-02",
+   "paperId": "2021-nbw",
+   "number": 2,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-03",
+   "paperId": "2021-nbw",
+   "number": 3,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-04",
+   "paperId": "2021-nbw",
+   "number": 4,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-05",
+   "paperId": "2021-nbw",
+   "number": 5,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-06",
+   "paperId": "2021-nbw",
+   "number": 6,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-07",
+   "paperId": "2021-nbw",
+   "number": 7,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-08",
+   "paperId": "2021-nbw",
+   "number": 8,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-09",
+   "paperId": "2021-nbw",
+   "number": 9,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-10",
+   "paperId": "2021-nbw",
+   "number": 10,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-11",
+   "paperId": "2021-nbw",
+   "number": 11,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-12",
+   "paperId": "2021-nbw",
+   "number": 12,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-13",
+   "paperId": "2021-nbw",
+   "number": 13,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-14",
+   "paperId": "2021-nbw",
+   "number": 14,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-15",
+   "paperId": "2021-nbw",
+   "number": 15,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbw-16",
+   "paperId": "2021-nbw",
+   "number": 16,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-01",
+   "paperId": "2023-nbw",
+   "number": 1,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-02",
+   "paperId": "2023-nbw",
+   "number": 2,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-03",
+   "paperId": "2023-nbw",
+   "number": 3,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-04",
+   "paperId": "2023-nbw",
+   "number": 4,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-05",
+   "paperId": "2023-nbw",
+   "number": 5,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-06",
+   "paperId": "2023-nbw",
+   "number": 6,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-07",
+   "paperId": "2023-nbw",
+   "number": 7,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-08",
+   "paperId": "2023-nbw",
+   "number": 8,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-09",
+   "paperId": "2023-nbw",
+   "number": 9,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-10",
+   "paperId": "2023-nbw",
+   "number": 10,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-11",
+   "paperId": "2023-nbw",
+   "number": 11,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-12",
+   "paperId": "2023-nbw",
+   "number": 12,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-13",
+   "paperId": "2023-nbw",
+   "number": 13,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-14",
+   "paperId": "2023-nbw",
+   "number": 14,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-15",
+   "paperId": "2023-nbw",
+   "number": 15,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2023-nbw-16",
+   "paperId": "2023-nbw",
+   "number": 16,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-01",
+   "paperId": "2021-nh1",
+   "number": 1,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-02",
+   "paperId": "2021-nh1",
+   "number": 2,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-03",
+   "paperId": "2021-nh1",
+   "number": 3,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-04",
+   "paperId": "2021-nh1",
+   "number": 4,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-05",
+   "paperId": "2021-nh1",
+   "number": 5,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-06",
+   "paperId": "2021-nh1",
+   "number": 6,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-07",
+   "paperId": "2021-nh1",
+   "number": 7,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-08",
+   "paperId": "2021-nh1",
+   "number": 8,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-09",
+   "paperId": "2021-nh1",
+   "number": 9,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-10",
+   "paperId": "2021-nh1",
+   "number": 10,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-11",
+   "paperId": "2021-nh1",
+   "number": 11,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-12",
+   "paperId": "2021-nh1",
+   "number": 12,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-13",
+   "paperId": "2021-nh1",
+   "number": 13,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-14",
+   "paperId": "2021-nh1",
+   "number": 14,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-15",
+   "paperId": "2021-nh1",
+   "number": 15,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh1-16",
+   "paperId": "2021-nh1",
+   "number": 16,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-01",
+   "paperId": "2021-nh2",
+   "number": 1,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-02",
+   "paperId": "2021-nh2",
+   "number": 2,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-03",
+   "paperId": "2021-nh2",
+   "number": 3,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-04",
+   "paperId": "2021-nh2",
+   "number": 4,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-05",
+   "paperId": "2021-nh2",
+   "number": 5,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-06",
+   "paperId": "2021-nh2",
+   "number": 6,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-07",
+   "paperId": "2021-nh2",
+   "number": 7,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-08",
+   "paperId": "2021-nh2",
+   "number": 8,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-09",
+   "paperId": "2021-nh2",
+   "number": 9,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-10",
+   "paperId": "2021-nh2",
+   "number": 10,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-11",
+   "paperId": "2021-nh2",
+   "number": 11,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-12",
+   "paperId": "2021-nh2",
+   "number": 12,
+   "type": "多选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-13",
+   "paperId": "2021-nh2",
+   "number": 13,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-14",
+   "paperId": "2021-nh2",
+   "number": 14,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-15",
+   "paperId": "2021-nh2",
+   "number": 15,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nh2-16",
+   "paperId": "2021-nh2",
+   "number": 16,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-jaw-01",
+   "paperId": "2021-jaw",
+   "number": 1,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-02",
+   "paperId": "2021-jaw",
+   "number": 2,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-03",
+   "paperId": "2021-jaw",
+   "number": 3,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-04",
+   "paperId": "2021-jaw",
+   "number": 4,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-05",
+   "paperId": "2021-jaw",
+   "number": 5,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-06",
+   "paperId": "2021-jaw",
+   "number": 6,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-07",
+   "paperId": "2021-jaw",
+   "number": 7,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-08",
+   "paperId": "2021-jaw",
+   "number": 8,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-09",
+   "paperId": "2021-jaw",
+   "number": 9,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-10",
+   "paperId": "2021-jaw",
+   "number": 10,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-11",
+   "paperId": "2021-jaw",
+   "number": 11,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-12",
+   "paperId": "2021-jaw",
+   "number": 12,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-13",
+   "paperId": "2021-jaw",
+   "number": 13,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-14",
+   "paperId": "2021-jaw",
+   "number": 14,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-15",
+   "paperId": "2021-jaw",
+   "number": 15,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-16",
+   "paperId": "2021-jaw",
+   "number": 16,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-17",
+   "paperId": "2021-jaw",
+   "number": 17,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-18",
+   "paperId": "2021-jaw",
+   "number": 18,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-19",
+   "paperId": "2021-jaw",
+   "number": 19,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-20",
+   "paperId": "2021-jaw",
+   "number": 20,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-21",
+   "paperId": "2021-jaw",
+   "number": 21,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-22",
+   "paperId": "2021-jaw",
+   "number": 22,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jaw-23",
+   "paperId": "2021-jaw",
+   "number": 23,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-01",
+   "paperId": "2021-jal",
+   "number": 1,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-02",
+   "paperId": "2021-jal",
+   "number": 2,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-03",
+   "paperId": "2021-jal",
+   "number": 3,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-04",
+   "paperId": "2021-jal",
+   "number": 4,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-05",
+   "paperId": "2021-jal",
+   "number": 5,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-06",
+   "paperId": "2021-jal",
+   "number": 6,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-07",
+   "paperId": "2021-jal",
+   "number": 7,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-08",
+   "paperId": "2021-jal",
+   "number": 8,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-09",
+   "paperId": "2021-jal",
+   "number": 9,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-10",
+   "paperId": "2021-jal",
+   "number": 10,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-11",
+   "paperId": "2021-jal",
+   "number": 11,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-12",
+   "paperId": "2021-jal",
+   "number": 12,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-13",
+   "paperId": "2021-jal",
+   "number": 13,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-14",
+   "paperId": "2021-jal",
+   "number": 14,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-15",
+   "paperId": "2021-jal",
+   "number": 15,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-16",
+   "paperId": "2021-jal",
+   "number": 16,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-17",
+   "paperId": "2021-jal",
+   "number": 17,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-18",
+   "paperId": "2021-jal",
+   "number": 18,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-19",
+   "paperId": "2021-jal",
+   "number": 19,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-20",
+   "paperId": "2021-jal",
+   "number": 20,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-21",
+   "paperId": "2021-jal",
+   "number": 21,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-22",
+   "paperId": "2021-jal",
+   "number": 22,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-jal-23",
+   "paperId": "2021-jal",
+   "number": 23,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2021-nbl-01",
+   "paperId": "2021-nbl",
+   "number": 1,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-02",
+   "paperId": "2021-nbl",
+   "number": 2,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-03",
+   "paperId": "2021-nbl",
+   "number": 3,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-04",
+   "paperId": "2021-nbl",
+   "number": 4,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-05",
+   "paperId": "2021-nbl",
+   "number": 5,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-06",
+   "paperId": "2021-nbl",
+   "number": 6,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-07",
+   "paperId": "2021-nbl",
+   "number": 7,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-08",
+   "paperId": "2021-nbl",
+   "number": 8,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-09",
+   "paperId": "2021-nbl",
+   "number": 9,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-10",
+   "paperId": "2021-nbl",
+   "number": 10,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-11",
+   "paperId": "2021-nbl",
+   "number": 11,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-12",
+   "paperId": "2021-nbl",
+   "number": 12,
+   "type": "单选题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-13",
+   "paperId": "2021-nbl",
+   "number": 13,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-14",
+   "paperId": "2021-nbl",
+   "number": 14,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-15",
+   "paperId": "2021-nbl",
+   "number": 15,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-16",
+   "paperId": "2021-nbl",
+   "number": 16,
+   "type": "填空题",
+   "why": "no-source-solution"
+  },
+  {
+   "id": "gk-2021-nbl-23",
+   "paperId": "2021-nbl",
+   "number": 23,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2022-jaw-07",
+   "paperId": "2022-jaw",
+   "number": 7,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  },
+  {
+   "id": "gk-2022-jal-02",
+   "paperId": "2022-jal",
+   "number": 2,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2022-jal-04",
+   "paperId": "2022-jal",
+   "number": 4,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2022-jal-05",
+   "paperId": "2022-jal",
+   "number": 5,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  },
+  {
+   "id": "gk-2022-nbl-06",
+   "paperId": "2022-nbl",
+   "number": 6,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2022-nbl-07",
+   "paperId": "2022-nbl",
+   "number": 7,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2022-nbl-08",
+   "paperId": "2022-nbl",
+   "number": 8,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2022-nbl-09",
+   "paperId": "2022-nbl",
+   "number": 9,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2022-nbl-11",
+   "paperId": "2022-nbl",
+   "number": 11,
+   "type": "单选题",
+   "why": "single-answer-length"
+  },
+  {
+   "id": "gk-2023-nbl-01",
+   "paperId": "2023-nbl",
+   "number": 1,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-02",
+   "paperId": "2023-nbl",
+   "number": 2,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-03",
+   "paperId": "2023-nbl",
+   "number": 3,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-04",
+   "paperId": "2023-nbl",
+   "number": 4,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-05",
+   "paperId": "2023-nbl",
+   "number": 5,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-06",
+   "paperId": "2023-nbl",
+   "number": 6,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-07",
+   "paperId": "2023-nbl",
+   "number": 7,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-08",
+   "paperId": "2023-nbl",
+   "number": 8,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-09",
+   "paperId": "2023-nbl",
+   "number": 9,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-10",
+   "paperId": "2023-nbl",
+   "number": 10,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-11",
+   "paperId": "2023-nbl",
+   "number": 11,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-12",
+   "paperId": "2023-nbl",
+   "number": 12,
+   "type": "单选题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-13",
+   "paperId": "2023-nbl",
+   "number": 13,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-14",
+   "paperId": "2023-nbl",
+   "number": 14,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-15",
+   "paperId": "2023-nbl",
+   "number": 15,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-16",
+   "paperId": "2023-nbl",
+   "number": 16,
+   "type": "填空题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-17",
+   "paperId": "2023-nbl",
+   "number": 17,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-18",
+   "paperId": "2023-nbl",
+   "number": 18,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-19",
+   "paperId": "2023-nbl",
+   "number": 19,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-20",
+   "paperId": "2023-nbl",
+   "number": 20,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-21",
+   "paperId": "2023-nbl",
+   "number": 21,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-22",
+   "paperId": "2023-nbl",
+   "number": 22,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2023-nbl-23",
+   "paperId": "2023-nbl",
+   "number": 23,
+   "type": "解答题",
+   "why": "bad-source-paper"
+  },
+  {
+   "id": "gk-2024-jaw-08",
+   "paperId": "2024-jaw",
+   "number": 8,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  },
+  {
+   "id": "gk-2024-jal-07",
+   "paperId": "2024-jal",
+   "number": 7,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  },
+  {
+   "id": "gk-2016-n2l-04",
+   "paperId": "2016-n2l",
+   "number": 4,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n2l-06",
+   "paperId": "2016-n2l",
+   "number": 6,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n2l-08",
+   "paperId": "2016-n2l",
+   "number": 8,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n2l-13",
+   "paperId": "2016-n2l",
+   "number": 13,
+   "type": "填空题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n2l-22",
+   "paperId": "2016-n2l",
+   "number": 22,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n2l-24",
+   "paperId": "2016-n2l",
+   "number": 24,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n3l-03",
+   "paperId": "2016-n3l",
+   "number": 3,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n3l-09",
+   "paperId": "2016-n3l",
+   "number": 9,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n3l-10",
+   "paperId": "2016-n3l",
+   "number": 10,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n3l-11",
+   "paperId": "2016-n3l",
+   "number": 11,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n3l-20",
+   "paperId": "2016-n3l",
+   "number": 20,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n3l-22",
+   "paperId": "2016-n3l",
+   "number": 22,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2016-n3l-24",
+   "paperId": "2016-n3l",
+   "number": 24,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2017-n2l-05",
+   "paperId": "2017-n2l",
+   "number": 5,
+   "type": "单选题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2017-n2l-20",
+   "paperId": "2017-n2l",
+   "number": 20,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2017-n2l-23",
+   "paperId": "2017-n2l",
+   "number": 23,
+   "type": "解答题",
+   "why": "duplicate-stem"
+  },
+  {
+   "id": "gk-2018-n2w-03",
+   "paperId": "2018-n2w",
+   "number": 3,
+   "type": "单选题",
+   "why": "choice-options-not-4"
+  }
+ ]
+}

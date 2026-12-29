@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 只为系统相机临时拍一张错题照片；用完即删，不长期保存原图 -->
+    <cache-path name="cuoti_camera" path="." />
+</paths>

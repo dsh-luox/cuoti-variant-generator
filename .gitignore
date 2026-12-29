@@ -1,0 +1,48 @@
+# ── 绝对不能提交的机密（签名库、签名密码、API Key 等）──
+app/android/keystore/
+app/android/keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+*.local
+
+# ── Android / Gradle 构建产物与缓存 ──
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/local.properties
+.gradle/
+build/
+*.iml
+
+# ── 依赖 / 运行缓存 ──
+node_modules/
+npm-debug.log*
+__pycache__/
+*.pyc
+
+# ── 日志 / 临时 / 编辑器 / 系统垃圾 ──
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# ── dist：只发布当前的 v0.3.0 APK、校验值与界面截图；旧 APK、构建日志不入库 ──
+app/dist/*
+!app/dist/screenshots/
+!app/dist/screenshots/**
+!app/dist/错题变式-v0.3.0.apk
+!app/dist/错题变式-v0.3.0.apk.sha256.txt
+
+# ── 题库下载时的大体积缓存/样例文件（不影响运行；保留在本机即可）──
+app/tools/gaokao-corpus/tree.json
+app/tools/sample-2025-national1.tex

@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>错题变式 · 手机版</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body class="app">
+
+<!-- ───────────── icons ───────────── -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.4l1.85 5.42a2.6 2.6 0 0 0 1.5 1.5L20.8 12l-5.45 1.85a2.6 2.6 0 0 0-1.5 1.5L12 21.6l-1.85-5.45a2.6 2.6 0 0 0-1.5-1.5L3.2 12l5.45-1.85a2.6 2.6 0 0 0 1.5-1.5z" fill="currentColor"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h2.8l1.35-2.2h7.7L17.2 8H20a1.5 1.5 0 0 1 1.5 1.5v8.8A1.5 1.5 0 0 1 20 19.8H4a1.5 1.5 0 0 1-1.5-1.5V9.5A1.5 1.5 0 0 1 4 8z"/><circle cx="12" cy="13.6" r="3.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.4" cy="9.4" r="1.5"/><path d="M21 15.2l-4.6-4.6L5.2 21"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4.2L19 9.2a2.55 2.55 0 0 0-3.6-3.6L4 16.4V20z"/><path d="M13.6 7.2l3.4 3.4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="4"/><path d="M11 13L19.8 4.2M16.2 7.8l2.4 2.4M13.4 10.6l2 2"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4.5 12h14M13 6.4l5.6 5.6L13 17.6"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9.2 6l6 6-6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20.2 20.2l-4.3-4.3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.7l4.5 4.5L19 7.6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2.5 4.2h6a4 4 0 0 1 3.5 2.1 4 4 0 0 1 3.5-2.1h6v14.2h-6a4 4 0 0 0-3.5 2 4 4 0 0 0-3.5-2h-6z"/><path d="M12 6.3v14.1"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.7"/><path d="M4.3 20.4c0-4 3.5-6.4 7.7-6.4s7.7 2.4 7.7 6.4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.35 5.35l1.63 1.63M17.02 17.02l1.63 1.63M18.65 5.35l-1.63 1.63M6.98 17.02l-1.63 1.63"/></symbol>
+    <symbol id="i-flower" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="12" cy="6.4" rx="3.2" ry="4"/><ellipse cx="12" cy="17.6" rx="3.2" ry="4"/><ellipse cx="6.4" cy="12" rx="4" ry="3.2"/><ellipse cx="17.6" cy="12" rx="4" ry="3.2"/><circle cx="12" cy="12" r="2.5" fill="#fffdf9"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.1l7.2 2.9v5.7c0 4.5-2.9 7.5-7.2 9.2-4.3-1.7-7.2-4.7-7.2-9.2V6z"/><path d="M8.8 12.3l2.2 2.2 4.2-4.3"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20.2 11.2a8.2 8.2 0 1 0-2.4 6.3"/><path d="M20.3 4.5v7h-7"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6.5 10.5L12 5l5.5 5.5"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.8 7.2c-3 1.2-4.8 3.5-4.8 6.8v2.8h5.6V12H7.2c0-1.4.8-2.4 2.6-3.2zM19.2 7.2c-3 1.2-4.8 3.5-4.8 6.8v2.8h5.6V12h-3.4c0-1.4.8-2.4 2.6-3.2z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.4 12S5.7 5.8 12 5.8 21.6 12 21.6 12 18.3 18.2 12 18.2 2.4 12 2.4 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </defs>
+</svg>
+
+<div class="studio">
+  <!-- ───────────── presentation side panel (desktop only) ───────────── -->
+  <aside class="studio-aside" aria-label="设计提案导航">
+    <div class="aside-brand">
+      <span class="brand-mark"><svg class="icon"><use href="#i-spark"/></svg></span>
+      <span class="aside-brand-name">错题变式</span>
+      <span class="aside-ver">界面提案 · v1</span>
+    </div>
+    <p class="aside-kicker">给高三女生用的数学错题变式工具</p>
+    <h1 class="aside-title">把错题，<br>变成<span class="marker">拿手题</span>。</h1>
+    <p class="aside-lead">奶油的纸感、晨雾般的丁香紫，再加一点杏桃色的温度。<br>柔和，但不轻飘——每一个按钮都为「好用」而长。</p>
+
+    <div class="token-row" aria-label="配色">
+      <span class="token" style="--c:#6a559f"><i></i><small>梅子紫</small></span>
+      <span class="token" style="--c:#f7f1e8"><i></i><small>奶油纸</small></span>
+      <span class="token" style="--c:#f2b69c"><i></i><small>杏桃</small></span>
+      <span class="token" style="--c:#86ab9d"><i></i><small>鼠尾草</small></span>
+    </div>
+
+    <div class="aside-nav-title"><span>页面速览</span><em>点一下直接看</em></div>
+    <nav class="aside-nav" aria-label="页面速览">
+      <button type="button" data-jump="welcome">01 欢迎页</button>
+      <button type="button" data-jump="home">02 今天 · 首页</button>
+      <button type="button" data-jump="sheet">03 上传方式</button>
+      <button type="button" data-jump="confirm">04 核对题目</button>
+      <button type="button" data-jump="loading">05 生成中</button>
+      <button type="button" data-jump="result">06 变式结果</button>
+      <button type="button" data-jump="history">07 错题本</button>
+      <button type="button" data-jump="me">08 我的</button>
+      <button type="button" data-jump="connect">09 连接 DeepSeek</button>
+      <button type="button" data-jump="result-solid">10 同类巩固</button>
+      <button type="button" data-jump="result-challenge">11 综合提高</button>
+      <button type="button" data-jump="reset">↺ 重置演示</button>
+    </nav>
+
+    <div class="aside-howto">
+      <p class="aside-howto-title">直接上手试试</p>
+      <p>点首页的 <b>上传错题</b> → 选「拍照」→ 核对文字 → 看生成动效（约 4 秒）→ 切换三档难度、展开答案解析 → 去「错题本」搜索、筛选、点开回看。</p>
+    </div>
+    <p class="aside-foot"><svg class="icon"><use href="#i-shield"/></svg>这是界面演示稿，不会真的上传照片或调用 API。</p>
+  </aside>
+
+  <!-- ───────────── phone stage ───────────── -->
+  <main class="stage">
+    <div class="phone" id="phone">
+      <div class="phone-screen" id="phone-screen">
+
+        <!-- status bar -->
+        <div class="statusbar" aria-hidden="true">
+          <span class="status-time" id="status-time">20:06</span>
+          <div class="status-right">
+            <svg width="17" height="12" viewBox="0 0 17 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4.6" y="5.8" width="3" height="6.2" rx="1"/><rect x="9.2" y="3.2" width="3" height="8.8" rx="1"/><rect x="13.8" y="0.5" width="3" height="11.5" rx="1"/></svg>
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M1.4 4.3a9.7 9.7 0 0 1 13.2 0"/><path d="M3.9 6.9a6.2 6.2 0 0 1 8.2 0"/><circle cx="8" cy="10" r="1.1" fill="currentColor" stroke="none"/></svg>
+            <svg width="25" height="12" viewBox="0 0 25 12"><rect x="0.6" y="0.6" width="21.8" height="10.8" rx="3.3" fill="none" stroke="currentColor" opacity=".4"/><rect x="2.2" y="2.2" width="16.4" height="7.6" rx="1.8" fill="currentColor"/><path d="M23.6 4v4c1-.4 1.2-1.2 1.2-2s-.2-1.6-1.2-2z" fill="currentColor" opacity=".45"/></svg>
+          </div>
+        </div>
+
+        <div class="screens" id="screens">
+
+          <!-- ───────── 01 WELCOME ───────── -->
+          <section class="screen welcome-screen" data-screen="welcome" data-label="欢迎页">
+            <div class="page-pad welcome-inner">
+              <div class="brand-row">
+                <span class="brand-mark"><svg class="icon"><use href="#i-spark"/></svg></span>
+                <span class="brand-word">错题变式</span>
+                <span class="brand-tag">数学</span>
+              </div>
+
+              <div class="welcome-art" aria-hidden="true">
+                <span class="art-halo"></span>
+                <span class="art-dot d1"></span><span class="art-dot d2"></span><span class="art-dot d3"></span>
+                <div class="art-card art-3"><span class="ac-no">03</span><span class="ac-label">综合提高</span><span class="ac-star">●●●</span></div>
+                <div class="art-card art-2"><span class="ac-no">02</span><span class="ac-label">同类巩固</span><span class="ac-star">●●○</span></div>
+                <div class="art-card art-1">
+                  <span class="ac-no">01</span><span class="ac-label">基础加固</span><span class="ac-star">●○○</span>
+                  <span class="ac-q">△ABC · 解三角形</span>
+                  <span class="ac-check"><svg class="icon"><use href="#i-check"/></svg></span>
+                </div>
+              </div>
+
+              <div class="welcome-copy">
+                <p class="eyebrow">给高三的你 · 数学</p>
+                <h1 class="welcome-title">把错题，<br>变成你的<span class="marker">拿手题</span>。</h1>
+                <p class="lead">拍下不会的数学题，AI 为你重新出 3 道变式题。从基础到提高，每一道都有答案和分步解析。</p>
+              </div>
+
+              <ul class="welcome-perks">
+                <li><span class="perk-ico"><svg class="icon"><use href="#i-book"/></svg></span><span><strong>拍照就会记住</strong>自动存进错题本，随时回看</span></li>
+                <li><span class="perk-ico"><svg class="icon"><use href="#i-spark"/></svg></span><span><strong>本地真题作参照</strong>按高考考法出新题，不照抄</span></li>
+                <li><span class="perk-ico"><svg class="icon"><use href="#i-check"/></svg></span><span><strong>每题都有解析</strong>答案、步骤、易错点都讲清</span></li>
+              </ul>
+
+              <div class="welcome-cta">
+                <button type="button" class="btn btn-primary btn-lg btn-block" data-go="connect">开始使用 <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+                <p class="tiny center">首次使用，只需填一次 DeepSeek API Key</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- ───────── 02 HOME ───────── -->
+          <section class="screen home-screen" data-screen="home" data-label="今天 · 首页">
+            <div class="page-pad home-pad">
+              <header class="home-greeting">
+                <div>
+                  <p class="eyebrow" id="home-date">12月21日 · 周一</p>
+                  <h1 class="greet" id="home-greet">晚上好，<br><span>今天也慢慢来。</span></h1>
+                </div>
+                <button type="button" class="avatar" data-tab="me" aria-label="打开我的页面">
+                  <svg class="icon"><use href="#i-flower"/></svg>
+                </button>
+              </header>
+
+              <article class="hero-card">
+                <span class="hero-orbit" aria-hidden="true"></span>
+                <span class="hero-glyph hg-a" aria-hidden="true">π</span>
+                <span class="hero-glyph hg-b" aria-hidden="true">△</span>
+                <span class="hero-glyph hg-c" aria-hidden="true">√x</span>
+                <p class="hero-kicker"><svg class="icon"><use href="#i-spark"/></svg> AI 变式练习</p>
+                <h2 class="hero-title">这道错题，<br>换个方式<span class="hero-em">拿下它</span>。</h2>
+                <p class="hero-sub">上传一道数学错题，给你 3 道刚刚好的变式。</p>
+                <div class="hero-actions">
+                  <button type="button" class="btn btn-upload" data-open-sheet>
+                    <span class="upload-ico"><svg class="icon"><use href="#i-camera"/></svg></span>
+                    <span>上传错题</span>
+                    <svg class="icon icon-tail"><use href="#i-arrow-right"/></svg>
+                  </button>
+                  <span class="hero-hint">拍照 · 相册 · 文字</span>
+                </div>
+              </article>
+
+              <section class="home-section">
+                <div class="section-head">
+                  <h3>最近记录</h3>
+                  <button type="button" class="link-more" data-tab="history">全部记录 <svg class="icon"><use href="#i-chevron-right"/></svg></button>
+                </div>
+                <div id="home-recent"></div>
+              </section>
+
+              <p class="home-quote"><svg class="icon"><use href="#i-quote"/></svg><span>每道错题，都是一次变厉害的机会。</span></p>
+            </div>
+          </section>
+
+          <!-- ───────── 04 CONFIRM ───────── -->
+          <section class="screen confirm-screen" data-screen="confirm" data-label="核对题目">
+            <div class="page-pad confirm-pad">
+              <header class="topbar">
+                <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+                <span class="topbar-title">核对题目</span>
+                <button type="button" class="text-btn" data-open-sheet>换一张</button>
+              </header>
+
+              <ol class="stepper" aria-label="步骤">
+                <li class="done"><span class="st-dot"><svg class="icon"><use href="#i-check"/></svg></span><span>上传</span></li>
+                <li class="current"><span class="st-dot">2</span><span>核对</span></li>
+                <li><span class="st-dot">3</span><span>变式</span></li>
+              </ol>
+
+              <div class="photo-card" id="photo-card">
+                <img id="photo-preview" class="photo-preview" alt="上传的错题照片" hidden>
+                <div class="ocr-overlay" id="ocr-overlay" hidden>
+                  <span class="ocr-spinner"></span>
+                  <span id="ocr-status-text">正在识别题目…</span>
+                </div>
+              </div>
+
+              <div class="recog-card">
+                <div class="label-row">
+                  <label for="question-input" id="recog-label">识别结果</label>
+                  <span class="edit-hint"><svg class="icon"><use href="#i-pencil"/></svg> 可直接修改</span>
+                </div>
+                <textarea id="question-input" rows="3" spellcheck="false" autocomplete="off" placeholder="识别后的题目文字会出现在这里，可以直接改。"></textarea>
+                <div class="recog-tags" id="recog-tags" hidden><span class="rt-label">识别到</span><span class="tag tag-lilac" id="recog-tag-1"></span><span class="tag" id="recog-tag-2"></span></div>
+              </div>
+
+              <div class="text-helper" aria-label="文字输入提示">
+                <p class="th-title">接下来会发生什么？</p>
+                <ul class="th-list">
+                  <li><span>1</span><div><b>先存进错题本</b>，同时识别考点，随时能回看</div></li>
+                  <li><span>2</span><div><b>对照高考考法</b>，按全国一卷风格命制新题</div></li>
+                  <li><span>3</span><div><b>出新题</b>：基础、巩固、提高各 1 道，带答案解析</div></li>
+                </ul>
+                <p class="th-note">答案不会自动显示，做完后点「查看答案与解析」再看。</p>
+              </div>
+
+              <p class="save-hint"><span class="save-ico"><svg class="icon"><use href="#i-check"/></svg></span>确认后存入错题本，随时可以回看</p>
+
+              <button type="button" class="btn btn-primary btn-lg btn-block" id="confirm-btn">确认无误，开始出题 <svg class="icon"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </section>
+
+          <!-- ───────── 05 LOADING ───────── -->
+          <section class="screen loading-screen" data-screen="loading" data-label="生成中">
+            <div class="page-pad loading-inner">
+              <div class="saved-pill"><span class="sp-ico"><svg class="icon"><use href="#i-check"/></svg></span>原错题已存入错题本</div>
+
+              <div class="orbit" aria-hidden="true">
+                <span class="orbit-ring ring-1"></span>
+                <span class="orbit-ring ring-2"></span>
+                <span class="orbit-ring ring-3"><i></i></span>
+                <span class="orbit-sat sat-1"></span>
+                <span class="orbit-sat sat-2"></span>
+                <div class="orbit-core"><svg class="icon"><use href="#i-spark"/></svg></div>
+              </div>
+
+              <div class="loading-copy">
+                <p class="eyebrow" id="loading-eyebrow">数学 · 正在出题</p>
+                <h1 class="loading-title">正在为你准备<br>3 道<span class="marker">刚刚好</span>的变式。</h1>
+                <p class="loading-sub">别着急，好题值得多等一会儿。原题也会附上答案与解析。</p>
+              </div>
+
+              <div class="progress-wrap">
+                <div class="progress-meta"><span id="loading-label">正在出新题并自检答案…</span><span class="progress-num"><strong id="loading-pct">68</strong>%</span></div>
+                <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+              </div>
+
+              <div class="loading-steps">
+                <div class="lstep" data-lstep="0"><span class="ls-mark">1</span><div class="ls-txt"><h3>读懂题目，锁定考点</h3><p id="loading-tags">识别到 解三角形 · 正弦定理</p></div></div>
+                <div class="lstep" data-lstep="1"><span class="ls-mark">2</span><div class="ls-txt"><h3 id="loading-step2-title">整理考法与命题思路</h3><p id="loading-step2-desc">按全国一卷风格，不照抄任何原题</p></div></div>
+                <div class="lstep" data-lstep="2"><span class="ls-mark">3</span><div class="ls-txt"><h3>先解原题，再出新题并复核</h3><p>原题答案解析 + 变式答案 · 排查易错点 · 防止超纲</p></div></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ───────── 06 RESULT ───────── -->
+          <section class="screen result-screen" data-screen="result" data-label="变式结果">
+            <div class="page-pad result-pad">
+              <header class="topbar">
+                <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+                <span class="topbar-title">变式结果</span>
+                <button type="button" class="saved-chip" data-tab="history"><svg class="icon"><use href="#i-check"/></svg>已存错题本 <svg class="icon icon-go"><use href="#i-chevron-right"/></svg></button>
+              </header>
+
+              <div class="origin-card">
+                <div class="origin-meta">
+                  <span class="eyebrow">原错题 · <span id="origin-subject">解三角形</span></span>
+                  <span class="origin-date" id="origin-date">今天 19:52</span>
+                </div>
+                <p class="origin-question" id="origin-question"></p>
+                <div class="origin-tip" id="origin-tip"></div>
+                <div id="origin-answer-slot"></div>
+              </div>
+
+              <div class="diff-tabs" id="diff-tabs" role="tablist" aria-label="三档难度"></div>
+              <article class="qcard" id="qcard"></article>
+
+              <div class="result-foot">
+                <button type="button" class="btn btn-primary btn-block" id="next-btn"><span>下一道</span><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+              </div>
+            </div>
+          </section>
+
+          <!-- ───────── 07 HISTORY ───────── -->
+          <section class="screen history-screen" data-screen="history" data-label="错题本">
+            <div class="page-pad history-pad">
+              <header class="page-head">
+                <div>
+                  <p class="eyebrow">错题本</p>
+                  <h1 class="page-title">每一道错题，<br>都算数。</h1>
+                </div>
+                <button type="button" class="round-add" data-open-sheet aria-label="上传新错题"><svg class="icon"><use href="#i-plus"/></svg></button>
+              </header>
+              <p class="history-sub">共 <b id="history-count">3</b> 道错题 · 已生成 <b id="variant-count">9</b> 道变式</p>
+
+              <label class="search-box">
+                <svg class="icon"><use href="#i-search"/></svg>
+                <input id="history-search" type="search" placeholder="搜索题目或考点" autocomplete="off" aria-label="搜索题目或考点">
+              </label>
+
+              <div class="filter-chips" id="filter-chips" aria-label="按考点筛选"></div>
+              <div class="history-list" id="history-list"></div>
+            </div>
+          </section>
+
+          <!-- ───────── 08 ME ───────── -->
+          <section class="screen me-screen" data-screen="me" data-label="我的">
+            <div class="page-pad me-pad">
+              <header class="page-head single">
+                <div>
+                  <p class="eyebrow">我的</p>
+                  <h1 class="page-title one-line">你的数学小角落。</h1>
+                </div>
+              </header>
+
+              <div class="profile-card">
+                <span class="profile-ava"><svg class="icon"><use href="#i-flower"/></svg></span>
+                <div class="profile-txt">
+                  <h2>高三 · 数学</h2>
+                  <p>已认真记下 <b id="me-count">3</b> 道错题</p>
+                </div>
+                <span class="local-chip"><svg class="icon"><use href="#i-shield"/></svg>本地</span>
+              </div>
+
+              <h3 class="group-title">DeepSeek 连接</h3>
+              <div class="conn-card">
+                <div class="conn-top">
+                  <span class="conn-ico"><svg class="icon"><use href="#i-key"/></svg></span>
+                  <div class="conn-title">
+                    <h3 id="conn-title">检查连接中…</h3>
+                    <p id="conn-sub">DeepSeek 官方 · deepseek-flash</p>
+                  </div>
+                  <span class="status-pill" id="conn-status"><i></i>检查中</span>
+                </div>
+                <div class="key-line"><span>API Key</span><code id="key-hint">未填写</code></div>
+                <div class="conn-btns">
+                  <button type="button" class="btn btn-soft btn-sm" id="test-conn"><svg class="icon"><use href="#i-refresh"/></svg><span>测试连接</span></button>
+                  <button type="button" class="link-btn" data-go="connect">更换 Key <svg class="icon"><use href="#i-chevron-right"/></svg></button>
+                </div>
+              </div>
+
+              <h3 class="group-title">我的数据</h3>
+              <div class="info-card">
+                <div class="info-row"><span><svg class="icon"><use href="#i-book"/></svg>错题记录</span><b id="me-records">3 道</b></div>
+                <div class="info-row"><span><svg class="icon"><use href="#i-spark"/></svg>已生成变式</span><b id="me-variants">9 道</b></div>
+                <div class="info-row"><span><svg class="icon"><use href="#i-book"/></svg>本地真题参考</span><b id="me-bank">— 道</b></div>
+                <div class="info-row"><span><svg class="icon"><use href="#i-shield"/></svg>保存位置</span><b>只在这台手机上</b></div>
+              </div>
+
+              <p class="me-tip"><svg class="icon"><use href="#i-quote"/></svg><span>答案和解析由 AI 生成，仅供参考。做完题，记得对照标准答案再核对一遍。</span></p>
+                <p class="version-line">错题变式 · 手机版 v0.3</p>
+            </div>
+          </section>
+
+          <!-- ───────── 09 CONNECT ───────── -->
+          <section class="screen connect-screen" data-screen="connect" data-label="连接 DeepSeek">
+            <div class="page-pad connect-pad">
+              <header class="topbar">
+                <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+                <span class="topbar-title">连接 DeepSeek</span>
+                <span class="topbar-space"></span>
+              </header>
+
+              <div class="connect-hero">
+                <span class="connect-halo"></span>
+                <span class="connect-orb"><svg class="icon"><use href="#i-key"/></svg></span>
+              </div>
+
+              <h1 class="connect-title">先连上 <span class="marker">DeepSeek</span>，<br>就可以开始出题了。</h1>
+              <p class="connect-lead">填一次你自己的 API Key。它就像一把只属于你的钥匙——手机直接连接 DeepSeek 官方服务，不需要经过电脑，也不经过我们的服务器。</p>
+
+              <div class="key-card">
+                <label for="api-key-input">API Key</label>
+                <div class="key-input-wrap">
+                  <input id="api-key-input" type="password" autocomplete="off" spellcheck="false" placeholder="sk-••••••••••••••••••••" aria-label="DeepSeek API Key">
+                  <button type="button" class="icon-btn tiny" id="key-eye" aria-label="显示或隐藏 Key"><svg class="icon"><use href="#i-eye"/></svg></button>
+                </div>
+                <p class="key-warn"><svg class="icon"><use href="#i-shield"/></svg>只保存在这台手机的安卓安全存储里；只有出题时才会发给 DeepSeek 官方。</p>
+              </div>
+
+              <button type="button" class="btn btn-primary btn-lg btn-block" id="test-key-btn"><span>测试连接</span><svg class="icon"><use href="#i-arrow-right"/></svg></button>
+
+              <div class="howto">
+                <p class="howto-title">还没有 API Key？</p>
+                <ol>
+                  <li><span>1</span>在浏览器打开 <a class="inline-link" href="https://platform.deepseek.com/" target="_blank" rel="noopener">DeepSeek 开放平台 ↗</a>，登录并充值。</li>
+                  <li><span>2</span>在「API Keys」里创建一个新的 Key。</li>
+                  <li><span>3</span>复制 Key，回到这里粘贴，再点「测试连接」。</li>
+                </ol>
+              </div>
+              <p class="tiny center connect-tiny">调用模型的费用，按用量从你自己的 DeepSeek 账户里扣。</p>
+            </div>
+          </section>
+
+          <!-- ───────── ERROR / RETRY ───────── -->
+          <section class="screen error-screen" data-screen="error" data-label="出题没成功">
+            <div class="page-pad error-pad">
+              <header class="topbar">
+                <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon"><use href="#i-arrow-left"/></svg></button>
+                <span class="topbar-title">出题没成功</span>
+                <span class="topbar-space"></span>
+              </header>
+
+              <div class="error-art" aria-hidden="true">
+                <span class="ea-bg"></span>
+                <span class="ea-mark"><svg class="icon"><use href="#i-refresh"/></svg></span>
+              </div>
+
+              <h1 class="error-title">这次没出成，<br>原题已经帮你<span class="marker">存好了</span>。</h1>
+              <p class="error-lead">原错题仍在错题本里，不会丢。看看下面的原因，再试一次就好。</p>
+
+              <div class="error-message" id="error-message"></div>
+              <div class="error-origin" id="error-origin"></div>
+
+              <div class="error-actions">
+                <button type="button" class="btn btn-primary btn-lg btn-block" id="retry-btn"><svg class="icon"><use href="#i-refresh"/></svg><span>重试出题</span></button>
+                <div class="error-links">
+                  <button type="button" class="link-btn" id="error-history-btn">先回错题本</button>
+                  <span class="err-dot">·</span>
+                  <button type="button" class="link-btn" id="error-key-btn">检查 API Key</button>
+                </div>
+              </div>
+              <p class="tiny center">重试不会重复保存原题记录。</p>
+            </div>
+          </section>
+
+        </div><!-- /screens -->
+
+        <!-- bottom tab bar -->
+        <nav class="tabbar is-hidden" id="tabbar" aria-label="主导航">
+          <span class="tab-indicator" aria-hidden="true"></span>
+          <button type="button" class="tab is-active" data-tab="home"><svg class="icon"><use href="#i-sun"/></svg><span>今天</span></button>
+          <button type="button" class="tab" data-tab="history"><svg class="icon"><use href="#i-book"/></svg><span>错题本</span></button>
+          <button type="button" class="tab" data-tab="me"><svg class="icon"><use href="#i-user"/></svg><span>我的</span></button>
+        </nav>
+
+        <!-- upload sheet -->
+        <div class="sheet-layer" id="sheet-layer" aria-hidden="true">
+          <div class="sheet-backdrop" data-close-sheet></div>
+          <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+            <span class="sheet-handle"></span>
+            <div class="sheet-head">
+              <div>
+                <p class="eyebrow">上传错题</p>
+                <h2 id="sheet-title">今天，想问哪一道？</h2>
+              </div>
+              <button type="button" class="icon-btn" data-close-sheet aria-label="关闭"><svg class="icon"><use href="#i-x"/></svg></button>
+            </div>
+            <div class="sheet-options">
+              <button type="button" class="sheet-option" data-upload-mode="photo">
+                <span class="so-ico so-camera"><svg class="icon"><use href="#i-camera"/></svg></span>
+                <span class="so-text"><strong>拍照</strong><small>对准题目，拍一张</small></span>
+                <svg class="icon so-chev"><use href="#i-chevron-right"/></svg>
+              </button>
+              <button type="button" class="sheet-option" data-upload-mode="album">
+                <span class="so-ico so-album"><svg class="icon"><use href="#i-image"/></svg></span>
+                <span class="so-text"><strong>从相册选择</strong><small>选一张已经拍好的照片</small></span>
+                <svg class="icon so-chev"><use href="#i-chevron-right"/></svg>
+              </button>
+              <button type="button" class="sheet-option" data-upload-mode="text">
+                <span class="so-ico so-text-ico"><svg class="icon"><use href="#i-pencil"/></svg></span>
+                <span class="so-text"><strong>粘贴或打字</strong><small>直接把题目文字贴进来</small></span>
+                <svg class="icon so-chev"><use href="#i-chevron-right"/></svg>
+              </button>
+            </div>
+            <p class="sheet-note"><span><svg class="icon"><use href="#i-check"/></svg></span>确认后会自动存进错题本，随时能回看</p>
+          </div>
+        </div>
+
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </div><!-- /phone-screen -->
+    </div><!-- /phone -->
+    <p class="stage-note">可交互界面原型 · 桌面端预览</p>
+  </main>
+</div>
+
+<script src="core.js"></script>
+<script src="bank.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
